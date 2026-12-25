@@ -1,0 +1,35 @@
+NANOERA MEDICARE — UPDATED WEBSITE DEPLOYMENT
+
+This ZIP contains the full React + Vite source project and the updated personalized-medicine homepage.
+
+GITHUB REPOSITORY
+https://github.com/ranukrdutta/nanoeramedicareprivatelimited
+
+STEPS
+1. Download and extract the ZIP on your computer.
+2. Open the extracted folder and make sure hidden files/folders are visible.
+3. Upload/replace the project contents in the repository's main branch. Include the .github folder.
+4. Commit the changes.
+5. Open GitHub → repository Settings → Pages.
+6. Ensure the source is set to GitHub Actions.
+7. Open Actions and wait for "Deploy Vite site to GitHub Pages" to finish successfully.
+8. Visit your existing GitHub Pages address or https://nanoeramedicare.com/.
+
+DO NOT DELETE
+- public/googlefa82cc720f4274e0.html (Google Search Console verification)
+- .github/workflows/deploy.yml (automatic deployment)
+- vite.config.js (repository base-path configuration)
+
+LOCAL PREVIEW (OPTIONAL)
+Install Node.js 20 or later, then run:
+  npm ci
+  npm run dev
+
+PRODUCTION BUILD
+  npm ci
+  npm run build
+
+The build output is created in dist/.
+
+NOTE
+Scientific sections describe research themes and areas for collaboration, not claims of currently available clinical services. Review organisation details and contact information before publication.
